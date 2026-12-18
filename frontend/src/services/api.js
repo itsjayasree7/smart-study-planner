@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: "http://localhost:5000/api"
+    baseURL: "https://smart-study-planner-backend-j.onrender.com/api"
 });
 
 // Automatically attach login token
