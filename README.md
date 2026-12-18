@@ -105,6 +105,28 @@ npm run dev
 
 Open `http://localhost:5173` in your browser.
 
+## API Testing
+
+The backend APIs were tested using Postman.
+
+**Backend URL:**  
+https://smart-study-planner-backend-j.onrender.com
+
+**API Endpoints:**
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/` | Check API status |
+| POST | `/api/auth/register` | Register user |
+| POST | `/api/auth/login` | Login user |
+| GET | `/api/preferences` | Get preferences |
+| PUT | `/api/preferences` | Update preferences |
+| POST | `/api/preferences/subjects` | Add subject |
+| PUT | `/api/preferences/subjects/:subjectId` | Update subject |
+| DELETE | `/api/preferences/subjects/:subjectId` | Delete subject |
+
+**Authentication:** JWT Bearer Token
+
 ## 🎯 Project Objective
 
 The main objective of Smart Study Planner is to help students improve their productivity, maintain consistent study habits, organize academic activities, and monitor their daily learning progress through a simple and user-friendly platform.
