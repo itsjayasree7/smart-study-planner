@@ -5,7 +5,7 @@ const API = axios.create({
     baseURL: "https://smart-study-planner-backend-j.onrender.com/api"
 });
 
-// Automatically attach login token
+// Automatically attach login token to every request
 API.interceptors.request.use((config) => {
     const token = localStorage.getItem("token");
 
@@ -17,3 +17,4 @@ API.interceptors.request.use((config) => {
 });
 
 export default API;
+
